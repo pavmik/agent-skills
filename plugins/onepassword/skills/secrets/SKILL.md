@@ -1,5 +1,5 @@
 ---
-name: 1password
+name: secrets
 description: Read and manage secrets and passwords in 1Password inside Claude Code via the op CLI - read any vault item/field, get TOTP codes, discover vaults and items, inject secrets into a command with op run, or create/update items. Use when a command fails with a missing or empty credential env var, when the user asks to "load secrets" / "run with op" / "get a password from 1Password", or whenever a task needs a credential that lives in 1Password.
 ---
 
