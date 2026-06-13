@@ -1,23 +1,30 @@
 # agent-skills
 
-A collection of [Claude Code](https://claude.com/claude-code) skills I use and share. Each top-level folder is one skill - a `SKILL.md` plus any supporting files.
+A [Claude Code](https://claude.com/claude-code) plugin marketplace - skills and commands I use and share.
 
-## Skills
+## Plugins
 
-| Skill | What it does |
+| Plugin | What it does |
 |---|---|
-| [`1password`](1password/) | Read and manage secrets/passwords from 1Password on demand via the `op` CLI, instead of keeping them in your shell environment. |
+| [`onepassword`](plugins/onepassword/) | Read and manage 1Password secrets on demand via the `op` CLI (read items/fields, TOTP, `op run` injection, create/update items), plus an `/op` command. Keeps credentials out of your shell environment. |
 
-## Install a skill
+## Install
 
-Copy the skill folder into your Claude Code skills directory (global, or `.claude/skills/` inside a project):
+Add this repo as a marketplace, then install a plugin:
 
-```bash
-git clone https://github.com/pavmik/agent-skills.git
-cp -r agent-skills/1password ~/.claude/skills/1password
+```
+/plugin marketplace add pavmik/agent-skills
+/plugin install onepassword@agent-skills
 ```
 
-Claude Code loads a skill automatically when a task matches its description, or you can invoke it explicitly.
+After install you get:
+- the **onepassword skill** - loads automatically when a task needs a 1Password credential
+- the **`/onepassword:op`** command - read a secret or run a command with secrets injected, on demand
+
+### Requirements
+
+- [1Password CLI](https://developer.1password.com/docs/cli/get-started/) v2+ (`op`)
+- Signed in via the desktop app integration, `op signin`, or a service account token
 
 ## License
 

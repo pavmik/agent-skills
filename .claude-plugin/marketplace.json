@@ -1,0 +1,14 @@
+{
+  "name": "agent-skills",
+  "owner": {
+    "name": "pavmik"
+  },
+  "description": "Claude Code skills and plugins I use and share.",
+  "plugins": [
+    {
+      "name": "onepassword",
+      "source": "./plugins/onepassword",
+      "description": "Read and manage 1Password secrets on demand via the op CLI, instead of keeping credentials in the shell environment."
+    }
+  ]
+}
