@@ -6,7 +6,7 @@ A [Claude Code](https://claude.com/claude-code) plugin marketplace - skills and 
 
 | Plugin | What it does |
 |---|---|
-| [`onepassword`](plugins/onepassword/) | Read and manage 1Password secrets on demand via the `op` CLI (read items/fields, TOTP, `op run` injection, create/update items), plus an `/op` command. Keeps credentials out of your shell environment. |
+| [`1password`](plugins/1password/) | Read and manage 1Password secrets on demand via the `op` CLI (read items/fields, TOTP, `op run` injection, create/update items), plus an `/op` command. Keeps credentials out of your shell environment. |
 
 ## Install
 
@@ -14,12 +14,12 @@ Add this repo as a marketplace, then install a plugin:
 
 ```
 /plugin marketplace add pavmik/agent-skills
-/plugin install onepassword@pavmik-agent-skills
+/plugin install 1password@pavmik-agent-skills
 ```
 
 After install you get:
-- the **onepassword skill** - loads automatically when a task needs a 1Password credential
-- the **`/onepassword:op`** command - read a secret or run a command with secrets injected, on demand
+- the **`1password:secrets`** skill - loads automatically when a task needs a 1Password credential
+- the **`/1password:op`** command - read a secret or run a command with secrets injected, on demand
 
 ### Requirements
 

@@ -6,8 +6,8 @@
   "description": "Claude Code skills and plugins I use and share.",
   "plugins": [
     {
-      "name": "onepassword",
-      "source": "./plugins/onepassword",
+      "name": "1password",
+      "source": "./plugins/1password",
       "description": "Read and manage 1Password secrets on demand via the op CLI, instead of keeping credentials in the shell environment."
     }
   ]

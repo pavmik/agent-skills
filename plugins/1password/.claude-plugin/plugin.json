@@ -1,5 +1,5 @@
 {
-  "name": "onepassword",
+  "name": "1password",
   "description": "Read and manage 1Password secrets on demand via the op CLI - read any vault item/field, get TOTP codes, inject secrets into a command with op run, or create/update items. Keeps credentials out of the shell environment.",
   "version": "1.0.0",
   "author": {
