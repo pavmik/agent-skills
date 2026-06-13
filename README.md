@@ -14,7 +14,7 @@ Add this repo as a marketplace, then install a plugin:
 
 ```
 /plugin marketplace add pavmik/agent-skills
-/plugin install onepassword@agent-skills
+/plugin install onepassword@pavmik-agent-skills
 ```
 
 After install you get:
